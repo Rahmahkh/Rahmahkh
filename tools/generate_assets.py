@@ -296,7 +296,7 @@ def stack():
 # ---------------------------------------------------------------- experience timeline
 def experience():
     items = [
-        ("AUG – NOV 2026", "AI & Intelligent Automation Program", "Ministry of Youth · CYBORG Intelligent Automation · 150 hours",
+        ("AUG – NOV 2026", "Applied AI Solutions Development", "Cyborg Academy · Ministry of Youth (Techno Youth) · Certified, 120 hours",
          ["AI agents, prompt engineering, Retrieval-Augmented Generation & LLMs",
           "Machine learning, deep learning, vector databases & embeddings"]),
         ("JUL – NOV 2025", "Database Administrator Intern (DBA)", "Luminus College · Oracle Database Administration Diploma · 300 hours",
@@ -373,7 +373,7 @@ def project(name, title, sub, tags, bullets, cta, badge=None, metrics=None, icon
 # ---------------------------------------------------------------- certifications
 def certs():
     items = [("300", "HOURS", "Oracle Database", "Administration Diploma", "Luminus College · MoDEE"),
-             ("150", "HOURS", "AI & Intelligent", "Automation Program", "Ministry of Youth · CYBORG"),
+             ("120", "HOURS", "Applied AI Solutions", "Development", "Cyborg Academy · Certified"),
              ("130", "HOURS", "Full Stack Web", "Development", "Digital Opportunity Trust"),
              ("36", "HOURS", "Digital Empowerment", "Microsoft Office", "Social Development Dir.")]
     W, H = 1200, 300
@@ -418,7 +418,7 @@ for n, t, s in [("about", "About Me", "who I am & what I do"),
                 ("stack", "Tech Stack", "tools I use to build secure, scalable systems"),
                 ("experience", "Experience & Education", "where I have learned and worked"),
                 ("projects", "Featured Projects", "things I have built"),
-                ("certs", "Certifications", "616+ hours of hands-on training"),
+                ("certs", "Certifications", "580+ hours of certified, hands-on training"),
                 ("stats", "GitHub Stats", "activity & languages"),
                 ("contact", "Let's Connect", "open to backend, full-stack & DBA roles")]:
     header(n, t, s)

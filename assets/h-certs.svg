@@ -47,7 +47,7 @@
 <text x="101.2" y="68.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#800020" fill-opacity="0.78">Certifications</text>
 <text x="100.6" y="67.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#800020" fill-opacity="0.89">Certifications</text>
 <text x="100" y="66" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="url(#titleFill)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="0.8">Certifications</text>
-<text x="102" y="94" font-size="15" fill="#e8a0b0" letter-spacing="1">616+ hours of hands-on training</text>
+<text x="102" y="94" font-size="15" fill="#e8a0b0" letter-spacing="1">580+ hours of certified, hands-on training</text>
 <line x1="455" y1="52" x2="1180" y2="52" stroke="url(#fadeLine)" stroke-width="2"/>
 <rect x="1166" y="45" width="14" height="14" transform="rotate(45 1173 52)" fill="#e9c46a"/>
 </svg>

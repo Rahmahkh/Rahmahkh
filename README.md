@@ -32,7 +32,7 @@ and performance tuning. These days I'm also building with <b>AI agents, RAG and 
 
 <img src="./assets/h-experience.svg" width="100%" alt="Experience & Education"/>
 
-<img src="./assets/experience.svg" width="100%" alt="AI program 2026, DBA intern at Luminus College 2025, Full-Stack Developer intern at Tahaluf Al Emarat 2024, B.Sc. Computer Science at Yarmouk University 2021–2025"/>
+<img src="./assets/experience.svg" width="100%" alt="Applied AI Solutions Development (Cyborg Academy) 2026, DBA intern at Luminus College 2025, Full-Stack Developer intern at Tahaluf Al Emarat 2024, B.Sc. Computer Science at Yarmouk University 2021–2025"/>
 
 <img src="./assets/h-projects.svg" width="100%" alt="Featured Projects"/>
 
@@ -49,7 +49,7 @@ and performance tuning. These days I'm also building with <b>AI agents, RAG and 
 
 <img src="./assets/h-certs.svg" width="100%" alt="Certifications"/>
 
-<img src="./assets/certifications.svg" width="100%" alt="Oracle DBA Diploma 300h, AI & Intelligent Automation 150h, Full Stack Web Development 130h, Microsoft Office 36h"/>
+<img src="./assets/certifications.svg" width="100%" alt="Oracle DBA Diploma 300h, Applied AI Solutions Development 120h (Cyborg Academy), Full Stack Web Development 130h, Microsoft Office 36h"/>
 
 <img src="./assets/h-stats.svg" width="100%" alt="GitHub Stats"/>
 
