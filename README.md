@@ -54,9 +54,6 @@ and performance tuning. These days I'm also building with <b>AI agents, RAG and 
 <img src="./assets/h-stats.svg" width="100%" alt="GitHub Stats"/>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rahmahkh&show_icons=true&include_all_commits=true&count_private=true&bg_color=1a0508&title_color=ffb3c1&icon_color=c9184a&text_color=f5e6e8&border_color=800020&ring_color=e9c46a&border_radius=14" alt="GitHub stats"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahmahkh&layout=compact&langs_count=6&bg_color=1a0508&title_color=ffb3c1&text_color=f5e6e8&border_color=800020&border_radius=14" alt="Top languages"/>
-  <br/><br/>
   <img src="https://streak-stats.demolab.com?user=Rahmahkh&background=1A0508&border=800020&ring=C9184A&fire=E9C46A&currStreakLabel=FFB3C1&sideLabels=FFB3C1&dates=E0A3B1&stroke=800020&currStreakNum=F5E6E8&sideNums=F5E6E8&border_radius=14" alt="Contribution streak"/>
 </div>
 
