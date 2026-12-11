@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12030a"/><stop offset="0.55" stop-color="#24050f"/><stop offset="1" stop-color="#3a0816"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b5173f"/><stop offset="1" stop-color="#6e0f25"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2c0712"/><stop offset="1" stop-color="#1a040b"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#f4dfa3"/><stop offset="1" stop-color="#e9c46a"/>
+  </linearGradient>
+  <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#ffb3c1"/><stop offset="1" stop-color="#e8a0b0"/>
+  </linearGradient>
+  <linearGradient id="extrude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#3d0914"/>
+  </linearGradient>
+  <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a9a"/><stop offset="1" stop-color="#c9184a"/>
+  </linearGradient>
+  <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#5a0b1d"/>
+  </linearGradient>
+  <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6a0f24"/><stop offset="1" stop-color="#2e0610"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<path d="M0,70 C200,20 400,120 600,70 C800,20 1000,120 1200,70 L1200,170 L0,170 Z" fill="#800020" fill-opacity="0.35"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0,70 C200,20 400,120 600,70 C800,20 1000,120 1200,70 L1200,170 L0,170 Z;M0,70 C200,120 400,20 600,70 C800,120 1000,20 1200,70 L1200,170 L0,170 Z;M0,70 C200,20 400,120 600,70 C800,20 1000,120 1200,70 L1200,170 L0,170 Z"/></path>
+<path d="M0,95 C250,55 450,135 700,95 C900,60 1050,125 1200,95 L1200,170 L0,170 Z" fill="url(#bg)"/>
+<text x="600" y="140" text-anchor="middle" font-size="20" font-weight="700" fill="#ffb3c1" letter-spacing="2">THANKS FOR VISITING  <tspan fill="#e9c46a">◆</tspan>  LET'S BUILD SOMETHING GREAT</text>
+</svg>

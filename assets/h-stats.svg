@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12030a"/><stop offset="0.55" stop-color="#24050f"/><stop offset="1" stop-color="#3a0816"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b5173f"/><stop offset="1" stop-color="#6e0f25"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2c0712"/><stop offset="1" stop-color="#1a040b"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#f4dfa3"/><stop offset="1" stop-color="#e9c46a"/>
+  </linearGradient>
+  <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#ffb3c1"/><stop offset="1" stop-color="#e8a0b0"/>
+  </linearGradient>
+  <linearGradient id="extrude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#3d0914"/>
+  </linearGradient>
+  <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a9a"/><stop offset="1" stop-color="#c9184a"/>
+  </linearGradient>
+  <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#5a0b1d"/>
+  </linearGradient>
+  <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6a0f24"/><stop offset="1" stop-color="#2e0610"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="fadeLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9184a"/><stop offset="1" stop-color="#800020" stop-opacity="0.2"/></linearGradient>
+</defs>
+<g filter="url(#shadow)"><polygon points="29.484,45.0 52,58 52,84 29.484,71.0" fill="url(#cubeL)"/>
+<polygon points="52,58 74.51599999999999,45.0 74.51599999999999,71.0 52,84" fill="url(#cubeR)"/>
+<polygon points="52,32 74.51599999999999,45.0 52,58 29.484,45.0" fill="url(#cubeTop)"/>
+<polyline points="29.484,45.0 52,58 74.51599999999999,45.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="52" y1="58" x2="52" y2="84" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.5s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+<text x="103.6" y="72.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#3d0914" fill-opacity="0.35">GitHub Stats</text>
+<text x="103.0" y="71.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#3d0914" fill-opacity="0.46">GitHub Stats</text>
+<text x="102.4" y="70.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#3d0914" fill-opacity="0.57">GitHub Stats</text>
+<text x="101.8" y="69.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#800020" fill-opacity="0.68">GitHub Stats</text>
+<text x="101.2" y="68.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#800020" fill-opacity="0.78">GitHub Stats</text>
+<text x="100.6" y="67.0" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="#800020" fill-opacity="0.89">GitHub Stats</text>
+<text x="100" y="66" font-size="40" font-weight="800" letter-spacing="0" text-anchor="start" fill="url(#titleFill)" stroke="#ffffff" stroke-opacity="0.15" stroke-width="0.8">GitHub Stats</text>
+<text x="102" y="94" font-size="15" fill="#e8a0b0" letter-spacing="1">activity &amp; languages</text>
+<line x1="408" y1="52" x2="1180" y2="52" stroke="url(#fadeLine)" stroke-width="2"/>
+<rect x="1166" y="45" width="14" height="14" transform="rotate(45 1173 52)" fill="#e9c46a"/>
+</svg>

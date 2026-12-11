@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12030a"/><stop offset="0.55" stop-color="#24050f"/><stop offset="1" stop-color="#3a0816"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b5173f"/><stop offset="1" stop-color="#6e0f25"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2c0712"/><stop offset="1" stop-color="#1a040b"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#f4dfa3"/><stop offset="1" stop-color="#e9c46a"/>
+  </linearGradient>
+  <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#ffb3c1"/><stop offset="1" stop-color="#e8a0b0"/>
+  </linearGradient>
+  <linearGradient id="extrude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#3d0914"/>
+  </linearGradient>
+  <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a9a"/><stop offset="1" stop-color="#c9184a"/>
+  </linearGradient>
+  <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#5a0b1d"/>
+  </linearGradient>
+  <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6a0f24"/><stop offset="1" stop-color="#2e0610"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect x="32" y="26" width="1140" height="378" rx="20" fill="#0c0206"/><rect x="26.0" y="20.0" width="1140" height="378" rx="20" fill="#3a0714"/><rect x="20" y="14" width="1140" height="378" rx="20" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="21.5" y="15.5" width="1137" height="56" rx="18" fill="#ffffff" fill-opacity="0.035"/>
+<rect x="20" y="14" width="1140" height="46" rx="20" fill="#3a0816"/><rect x="20" y="40" width="1140" height="20" fill="#3a0816"/>
+<circle cx="52" cy="37" r="7" fill="#ff5f57"/>
+<circle cx="76" cy="37" r="7" fill="#febc2e"/>
+<circle cx="100" cy="37" r="7" fill="#28c840"/>
+<text x="590.0" y="43" text-anchor="middle" font-size="15" fill="#e8a0b0" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace">RahmahRababah.cs</text>
+<text x="62" y="96" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">1</text>
+<g opacity="0"><text x="84" y="96" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">public class </tspan><tspan fill="#f4dfa3">RahmahRababah</tspan><tspan fill="#fbeff1"> : </tspan><tspan fill="#f4dfa3">Developer</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.30s" fill="freeze"/></g>
+<text x="62" y="126" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">2</text>
+<g opacity="0"><text x="84" y="126" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#fbeff1">{</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.58s" fill="freeze"/></g>
+<text x="62" y="156" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">3</text>
+<g opacity="0"><text x="84" y="156" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">    public string </tspan><tspan fill="#fbeff1">Role      </tspan><tspan fill="#ff7aa2">=&gt; </tspan><tspan fill="#ffc2cf">"Full-Stack Developer | Database Administrator"</tspan><tspan fill="#fbeff1">;</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.86s" fill="freeze"/></g>
+<text x="62" y="186" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">4</text>
+<g opacity="0"><text x="84" y="186" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">    public string </tspan><tspan fill="#fbeff1">Location  </tspan><tspan fill="#ff7aa2">=&gt; </tspan><tspan fill="#ffc2cf">"Amman, Jordan"</tspan><tspan fill="#fbeff1">;</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.14s" fill="freeze"/></g>
+<text x="62" y="216" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">5</text>
+<g opacity="0"><text x="84" y="216" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">    public string </tspan><tspan fill="#fbeff1">Education </tspan><tspan fill="#ff7aa2">=&gt; </tspan><tspan fill="#ffc2cf">"B.Sc. Computer Science, Yarmouk University"</tspan><tspan fill="#fbeff1">;</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.42s" fill="freeze"/></g>
+<text x="62" y="246" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">6</text>
+<g opacity="0"><text x="84" y="246" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">    public string[] </tspan><tspan fill="#fbeff1">Backend  </tspan><tspan fill="#ff7aa2">= </tspan><tspan fill="#fbeff1">{ </tspan><tspan fill="#ffc2cf">"C#"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"ASP.NET Core"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"EF Core"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"REST"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"JWT"</tspan><tspan fill="#fbeff1"> };</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.70s" fill="freeze"/></g>
+<text x="62" y="276" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">7</text>
+<g opacity="0"><text x="84" y="276" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">    public string[] </tspan><tspan fill="#fbeff1">Databases</tspan><tspan fill="#ff7aa2">= </tspan><tspan fill="#fbeff1">{ </tspan><tspan fill="#ffc2cf">"SQL Server"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"Oracle"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"MySQL"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"PL/SQL"</tspan><tspan fill="#fbeff1">, </tspan><tspan fill="#ffc2cf">"RMAN"</tspan><tspan fill="#fbeff1"> };</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.98s" fill="freeze"/></g>
+<text x="62" y="306" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">8</text>
+<g opacity="0"><text x="84" y="306" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#ff7aa2">    public string </tspan><tspan fill="#fbeff1">Learning  </tspan><tspan fill="#ff7aa2">=&gt; </tspan><tspan fill="#ffc2cf">"AI Agents · RAG · LLMs · Vector DBs"</tspan><tspan fill="#fbeff1">;</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="2.26s" fill="freeze"/></g>
+<text x="62" y="336" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">9</text>
+<g opacity="0"><text x="84" y="336" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#a8707d">    // I build secure, scalable backends and keep databases fast &amp; recoverable.</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="2.54s" fill="freeze"/></g>
+<text x="62" y="366" font-size="14" fill="#a8707d" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" text-anchor="end">10</text>
+<g opacity="0"><text x="84" y="366" font-size="17" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" xml:space="preserve"><tspan fill="#fbeff1">}</tspan></text><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="2.82s" fill="freeze"/></g>
+<rect x="100" y="351" width="10" height="20" fill="#c9184a"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<g filter="url(#shadow)"><polygon points="1059.02,315.0 1085,330 1085,360 1059.02,345.0" fill="url(#cubeL)"/>
+<polygon points="1085,330 1110.98,315.0 1110.98,345.0 1085,360" fill="url(#cubeR)"/>
+<polygon points="1085,300 1110.98,315.0 1085,330 1059.02,315.0" fill="url(#cubeTop)"/>
+<polyline points="1059.02,315.0 1085,330 1110.98,315.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="1085" y1="330" x2="1085" y2="360" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/>
+<text transform="matrix(0.866,-0.5,0.866,0.5,1085,315.0)" text-anchor="middle" dominant-baseline="central" font-size="14.4" font-weight="800" fill="#fbeff1">C#</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+</svg>

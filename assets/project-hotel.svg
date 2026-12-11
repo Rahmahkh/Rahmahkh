@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="360" viewBox="0 0 590 360" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12030a"/><stop offset="0.55" stop-color="#24050f"/><stop offset="1" stop-color="#3a0816"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b5173f"/><stop offset="1" stop-color="#6e0f25"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2c0712"/><stop offset="1" stop-color="#1a040b"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#f4dfa3"/><stop offset="1" stop-color="#e9c46a"/>
+  </linearGradient>
+  <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#ffb3c1"/><stop offset="1" stop-color="#e8a0b0"/>
+  </linearGradient>
+  <linearGradient id="extrude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#3d0914"/>
+  </linearGradient>
+  <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a9a"/><stop offset="1" stop-color="#c9184a"/>
+  </linearGradient>
+  <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#5a0b1d"/>
+  </linearGradient>
+  <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6a0f24"/><stop offset="1" stop-color="#2e0610"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect x="26" y="22" width="546" height="320" rx="20" fill="#0c0206"/><rect x="20.0" y="16.0" width="546" height="320" rx="20" fill="#3a0714"/><rect x="14" y="10" width="546" height="320" rx="20" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="15.5" y="11.5" width="543" height="56" rx="18" fill="#ffffff" fill-opacity="0.035"/>
+<g filter="url(#shadow)"><polygon points="44.019999999999996,59.0 70,74 70,104 44.019999999999996,89.0" fill="url(#cubeL)"/>
+<polygon points="70,74 95.98,59.0 95.98,89.0 70,104" fill="url(#cubeR)"/>
+<polygon points="70,44 95.98,59.0 70,74 44.019999999999996,59.0" fill="url(#cubeTop)"/>
+<polyline points="44.019999999999996,59.0 70,74 95.98,59.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="70" y1="74" x2="70" y2="104" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/>
+<text transform="matrix(0.866,-0.5,0.866,0.5,70,59.0)" text-anchor="middle" dominant-baseline="central" font-size="14.4" font-weight="800" fill="#fbeff1">C#</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+<text x="122" y="62" font-size="24" font-weight="800" fill="#fbeff1">Hotel Booking Platform</text>
+<text x="122" y="88" font-size="15" font-weight="600" fill="#e9c46a">Backend · Tahaluf Al Emarat internship</text>
+<rect x="42" y="127" width="8" height="8" transform="rotate(45 46 131)" fill="#c9184a"/><text x="62" y="136" font-size="15.5" fill="#e8a0b0">Secure authentication with role-based access control (RBAC)</text>
+<rect x="42" y="154" width="8" height="8" transform="rotate(45 46 158)" fill="#c9184a"/><text x="62" y="163" font-size="15.5" fill="#e8a0b0">Admin dashboard for hotels, images, reviews &amp; messages</text>
+<rect x="42" y="181" width="8" height="8" transform="rotate(45 46 185)" fill="#c9184a"/><text x="62" y="190" font-size="15.5" fill="#e8a0b0">Optimized EF Core &amp; LINQ queries, plus email notifications</text>
+<rect x="42" y="208" width="8" height="8" transform="rotate(45 46 212)" fill="#c9184a"/><text x="62" y="217" font-size="15.5" fill="#e8a0b0">Team workflow on GitHub with a responsive Bootstrap UI</text>
+<rect x="40" y="278" width="112" height="28" rx="14" fill="#0c0206"/><rect x="40" y="274" width="112" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="96.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">ASP.NET Core</text>
+<rect x="161" y="278" width="75" height="28" rx="14" fill="#0c0206"/><rect x="161" y="274" width="75" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="198.5" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">EF Core</text>
+<rect x="245" y="278" width="98" height="28" rx="14" fill="#0c0206"/><rect x="245" y="274" width="98" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="294.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">SQL Server</text>
+<rect x="352" y="278" width="90" height="28" rx="14" fill="#0c0206"/><rect x="352" y="274" width="90" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="397.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">Bootstrap</text>
+<text x="542" y="318" text-anchor="end" font-size="14" font-weight="700" fill="#e9c46a">Backend case study →</text>
+</svg>

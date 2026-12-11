@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="360" viewBox="0 0 590 360" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12030a"/><stop offset="0.55" stop-color="#24050f"/><stop offset="1" stop-color="#3a0816"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b5173f"/><stop offset="1" stop-color="#6e0f25"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2c0712"/><stop offset="1" stop-color="#1a040b"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#f4dfa3"/><stop offset="1" stop-color="#e9c46a"/>
+  </linearGradient>
+  <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#ffb3c1"/><stop offset="1" stop-color="#e8a0b0"/>
+  </linearGradient>
+  <linearGradient id="extrude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#3d0914"/>
+  </linearGradient>
+  <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a9a"/><stop offset="1" stop-color="#c9184a"/>
+  </linearGradient>
+  <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#5a0b1d"/>
+  </linearGradient>
+  <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6a0f24"/><stop offset="1" stop-color="#2e0610"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<rect x="26" y="22" width="546" height="320" rx="20" fill="#0c0206"/><rect x="20.0" y="16.0" width="546" height="320" rx="20" fill="#3a0714"/><rect x="14" y="10" width="546" height="320" rx="20" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="15.5" y="11.5" width="543" height="56" rx="18" fill="#ffffff" fill-opacity="0.035"/>
+<g filter="url(#shadow)"><polygon points="44.019999999999996,59.0 70,74 70,104 44.019999999999996,89.0" fill="url(#cubeL)"/>
+<polygon points="70,74 95.98,59.0 95.98,89.0 70,104" fill="url(#cubeR)"/>
+<polygon points="70,44 95.98,59.0 70,74 44.019999999999996,59.0" fill="url(#cubeTop)"/>
+<polyline points="44.019999999999996,59.0 70,74 95.98,59.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="70" y1="74" x2="70" y2="104" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/>
+<text transform="matrix(0.866,-0.5,0.866,0.5,70,59.0)" text-anchor="middle" dominant-baseline="central" font-size="14.4" font-weight="800" fill="#fbeff1">AR</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+<text x="122" y="62" font-size="24" font-weight="800" fill="#fbeff1">Al-Moallem Driving Center</text>
+<text x="122" y="88" font-size="15" font-weight="600" fill="#e9c46a">Arabic RTL driving-theory learning platform</text>
+<rect x="478" y="30" width="70" height="26" rx="13" fill="#14532d" stroke="#4ade80"/><circle cx="494" cy="43" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></circle><text x="504" y="48" font-size="12.5" font-weight="800" letter-spacing="1" fill="#bbf7d0">LIVE</text>
+<text x="40" y="136" font-size="28" font-weight="850" fill="url(#gold)">458</text><text x="40" y="156" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e8a0b0">QUESTIONS</text>
+<text x="212" y="136" font-size="28" font-weight="850" fill="url(#gold)">12</text><text x="212" y="156" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e8a0b0">EXAM MODELS</text>
+<text x="384" y="136" font-size="28" font-weight="850" fill="url(#gold)">11</text><text x="384" y="156" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e8a0b0">SCREEN SIZES</text>
+<rect x="42" y="175" width="8" height="8" transform="rotate(45 46 179)" fill="#c9184a"/><text x="62" y="184" font-size="15.5" fill="#e8a0b0">Timed exam room: 60 Qs / 60 min, auto-submit, flag-for-review</text>
+<rect x="42" y="202" width="8" height="8" transform="rotate(45 46 206)" fill="#c9184a"/><text x="62" y="211" font-size="15.5" fill="#e8a0b0">Arabic search, filters, instant feedback, cross-tab sync</text>
+<rect x="42" y="229" width="8" height="8" transform="rotate(45 46 233)" fill="#c9184a"/><text x="62" y="238" font-size="15.5" fill="#e8a0b0">PyMuPDF pipeline to extract questions &amp; images from books</text>
+<rect x="40" y="278" width="53" height="28" rx="14" fill="#0c0206"/><rect x="40" y="274" width="53" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="66.5" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">HTML</text>
+<rect x="102" y="278" width="46" height="28" rx="14" fill="#0c0206"/><rect x="102" y="274" width="46" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="125.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">CSS</text>
+<rect x="157" y="278" width="98" height="28" rx="14" fill="#0c0206"/><rect x="157" y="274" width="98" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="206.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">JavaScript</text>
+<rect x="264" y="278" width="68" height="28" rx="14" fill="#0c0206"/><rect x="264" y="274" width="68" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="298.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">Python</text>
+<rect x="341" y="278" width="98" height="28" rx="14" fill="#0c0206"/><rect x="341" y="274" width="98" height="28" rx="14" fill="#800020" stroke="#c9184a"/><text x="390.0" y="293" text-anchor="middle" font-size="13" font-weight="650" fill="#fbeff1">Playwright</text>
+<text x="542" y="318" text-anchor="end" font-size="14" font-weight="700" fill="#e9c46a">al-moallem.pages.dev →</text>
+</svg>

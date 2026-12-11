@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="706" viewBox="0 0 1200 706" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#12030a"/><stop offset="0.55" stop-color="#24050f"/><stop offset="1" stop-color="#3a0816"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b5173f"/><stop offset="1" stop-color="#6e0f25"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2c0712"/><stop offset="1" stop-color="#1a040b"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#f4dfa3"/><stop offset="1" stop-color="#e9c46a"/>
+  </linearGradient>
+  <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#ffb3c1"/><stop offset="1" stop-color="#e8a0b0"/>
+  </linearGradient>
+  <linearGradient id="extrude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#3d0914"/>
+  </linearGradient>
+  <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a9a"/><stop offset="1" stop-color="#c9184a"/>
+  </linearGradient>
+  <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a4133c"/><stop offset="1" stop-color="#5a0b1d"/>
+  </linearGradient>
+  <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6a0f24"/><stop offset="1" stop-color="#2e0610"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c46a"/><stop offset="0.5" stop-color="#c9184a"/><stop offset="1" stop-color="#800020" stop-opacity="0.3"/></linearGradient>
+</defs>
+<line x1="92" y1="40" x2="92" y2="666" stroke="url(#rail)" stroke-width="4" stroke-linecap="round"/>
+<circle r="5" fill="#e9c46a" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M92,40 L92,666"/></circle>
+<g opacity="0"><g filter="url(#shadow)"><polygon points="72.94800000000001,78.0 92,89.0 92,111.0 72.94800000000001,100.0" fill="url(#cubeL)"/>
+<polygon points="92,89.0 111.05199999999999,78.0 111.05199999999999,100.0 92,111.0" fill="url(#cubeR)"/>
+<polygon points="92,67.0 111.05199999999999,78.0 92,89.0 72.94800000000001,78.0" fill="url(#cubeTop)"/>
+<polyline points="72.94800000000001,78.0 92,89.0 111.05199999999999,78.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="92" y1="89.0" x2="92" y2="111.0" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/></g><rect x="159" y="35" width="1000" height="138" rx="16" fill="#0c0206"/><rect x="154.5" y="30.5" width="1000" height="138" rx="16" fill="#3a0714"/><rect x="150" y="26" width="1000" height="138" rx="16" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="151.5" y="27.5" width="997" height="46" rx="14" fill="#ffffff" fill-opacity="0.035"/><text x="180" y="68" font-size="23" font-weight="750" fill="#fbeff1">AI &amp; Intelligent Automation Program</text><rect x="970" y="46" width="156" height="32" rx="16" fill="#800020" stroke="#c9184a"/><text x="1048.0" y="67" text-anchor="middle" font-size="13.5" font-weight="750" letter-spacing="1.2" fill="#f4dfa3">AUG – NOV 2026</text><text x="180" y="96" font-size="16" font-weight="600" fill="#e9c46a">Ministry of Youth · CYBORG Intelligent Automation · 150 hours</text><rect x="182" y="115" width="8" height="8" transform="rotate(45 186 119)" fill="#c9184a"/><text x="202" y="124" font-size="16" fill="#e8a0b0">AI agents, prompt engineering, Retrieval-Augmented Generation &amp; LLMs</text><rect x="182" y="140" width="8" height="8" transform="rotate(45 186 144)" fill="#c9184a"/><text x="202" y="149" font-size="16" fill="#e8a0b0">Machine learning, deep learning, vector databases &amp; embeddings</text><animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.8s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></g>
+<g opacity="0"><g filter="url(#shadow)"><polygon points="72.94800000000001,242.0 92,253.0 92,275.0 72.94800000000001,264.0" fill="url(#cubeL)"/>
+<polygon points="92,253.0 111.05199999999999,242.0 111.05199999999999,264.0 92,275.0" fill="url(#cubeR)"/>
+<polygon points="92,231.0 111.05199999999999,242.0 92,253.0 72.94800000000001,242.0" fill="url(#cubeTop)"/>
+<polyline points="72.94800000000001,242.0 92,253.0 111.05199999999999,242.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="92" y1="253.0" x2="92" y2="275.0" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/></g><rect x="159" y="199" width="1000" height="138" rx="16" fill="#0c0206"/><rect x="154.5" y="194.5" width="1000" height="138" rx="16" fill="#3a0714"/><rect x="150" y="190" width="1000" height="138" rx="16" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="151.5" y="191.5" width="997" height="46" rx="14" fill="#ffffff" fill-opacity="0.035"/><text x="180" y="232" font-size="23" font-weight="750" fill="#fbeff1">Database Administrator Intern (DBA)</text><rect x="970" y="210" width="156" height="32" rx="16" fill="#800020" stroke="#c9184a"/><text x="1048.0" y="231" text-anchor="middle" font-size="13.5" font-weight="750" letter-spacing="1.2" fill="#f4dfa3">JUL – NOV 2025</text><text x="180" y="260" font-size="16" font-weight="600" fill="#e9c46a">Luminus College · Oracle Database Administration Diploma · 300 hours</text><rect x="182" y="279" width="8" height="8" transform="rotate(45 186 283)" fill="#c9184a"/><text x="202" y="288" font-size="16" fill="#e8a0b0">Administered Oracle Database &amp; SQL Server environments in hands-on labs</text><rect x="182" y="304" width="8" height="8" transform="rotate(45 186 308)" fill="#c9184a"/><text x="202" y="313" font-size="16" fill="#e8a0b0">RMAN backup, recovery &amp; disaster recovery · PL/SQL · roles &amp; migrations</text><animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.45s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.8s" begin="0.45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></g>
+<g opacity="0"><g filter="url(#shadow)"><polygon points="72.94800000000001,406.0 92,417.0 92,439.0 72.94800000000001,428.0" fill="url(#cubeL)"/>
+<polygon points="92,417.0 111.05199999999999,406.0 111.05199999999999,428.0 92,439.0" fill="url(#cubeR)"/>
+<polygon points="92,395.0 111.05199999999999,406.0 92,417.0 72.94800000000001,406.0" fill="url(#cubeTop)"/>
+<polyline points="72.94800000000001,406.0 92,417.0 111.05199999999999,406.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="92" y1="417.0" x2="92" y2="439.0" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/></g><rect x="159" y="363" width="1000" height="138" rx="16" fill="#0c0206"/><rect x="154.5" y="358.5" width="1000" height="138" rx="16" fill="#3a0714"/><rect x="150" y="354" width="1000" height="138" rx="16" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="151.5" y="355.5" width="997" height="46" rx="14" fill="#ffffff" fill-opacity="0.035"/><text x="180" y="396" font-size="23" font-weight="750" fill="#fbeff1">Full-Stack Developer (Backend-Focused)</text><rect x="970" y="374" width="156" height="32" rx="16" fill="#800020" stroke="#c9184a"/><text x="1048.0" y="395" text-anchor="middle" font-size="13.5" font-weight="750" letter-spacing="1.2" fill="#f4dfa3">JUN – SEP 2024</text><text x="180" y="424" font-size="16" font-weight="600" fill="#e9c46a">Tahaluf Al Emarat · Technical Internship</text><rect x="182" y="443" width="8" height="8" transform="rotate(45 186 447)" fill="#c9184a"/><text x="202" y="452" font-size="16" fill="#e8a0b0">Built a hotel booking platform backend with ASP.NET Core &amp; EF Core, with RBAC</text><rect x="182" y="468" width="8" height="8" transform="rotate(45 186 472)" fill="#c9184a"/><text x="202" y="477" font-size="16" fill="#e8a0b0">Optimized SQL Server, LINQ &amp; EF Core queries · admin dashboard · email alerts</text><animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.8s" begin="0.7s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></g>
+<g opacity="0"><g filter="url(#shadow)"><polygon points="72.94800000000001,570.0 92,581.0 92,603.0 72.94800000000001,592.0" fill="url(#cubeL)"/>
+<polygon points="92,581.0 111.05199999999999,570.0 111.05199999999999,592.0 92,603.0" fill="url(#cubeR)"/>
+<polygon points="92,559.0 111.05199999999999,570.0 92,581.0 72.94800000000001,570.0" fill="url(#cubeTop)"/>
+<polyline points="72.94800000000001,570.0 92,581.0 111.05199999999999,570.0" fill="none" stroke="#ffb3c1" stroke-opacity="0.55" stroke-width="1"/>
+<line x1="92" y1="581.0" x2="92" y2="603.0" stroke="#ffb3c1" stroke-opacity="0.25" stroke-width="1"/></g><rect x="159" y="527" width="1000" height="138" rx="16" fill="#0c0206"/><rect x="154.5" y="522.5" width="1000" height="138" rx="16" fill="#3a0714"/><rect x="150" y="518" width="1000" height="138" rx="16" fill="url(#panel)" stroke="#800020" stroke-width="1.5"/><rect x="151.5" y="519.5" width="997" height="46" rx="14" fill="#ffffff" fill-opacity="0.035"/><text x="180" y="560" font-size="23" font-weight="750" fill="#fbeff1">B.Sc. in Computer Science</text><rect x="997" y="538" width="129" height="32" rx="16" fill="#800020" stroke="#c9184a"/><text x="1061.5" y="559" text-anchor="middle" font-size="13.5" font-weight="750" letter-spacing="1.2" fill="#f4dfa3">2021 – 2025</text><text x="180" y="588" font-size="16" font-weight="600" fill="#e9c46a">Yarmouk University · GPA 78.6% (Very Good)</text><rect x="182" y="607" width="8" height="8" transform="rotate(45 186 611)" fill="#c9184a"/><text x="202" y="616" font-size="16" fill="#e8a0b0">Database Systems, Software Engineering, Data Structures &amp; Algorithms</text><rect x="182" y="632" width="8" height="8" transform="rotate(45 186 636)" fill="#c9184a"/><text x="202" y="641" font-size="16" fill="#e8a0b0">Object-Oriented Programming and Web Development</text><animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.95s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.8s" begin="0.95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></g>
+</svg>
